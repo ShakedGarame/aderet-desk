@@ -95,6 +95,8 @@ var DESK = {
         };
       } });
     }
+    // ☰ menu → "התנתקות": forget this phone's session; the page then asks for a Google sign-in again.
+    window.aderetDeskSignOut = function () { localStorage.removeItem(KEY); location.reload(); };
     window.google = { script: {
       run: runner(),
       url: { getLocation: function (cb) {
